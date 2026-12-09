@@ -1,0 +1,6 @@
+{
+  "name": "AssetCore ITAM",
+  "description": "Multi-tenant enterprise IT Asset Management SaaS console with 4-tier RBAC, exclusive user/site allocations, maintenance tracking, procurement, Excel import/export, and per-page activity logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
